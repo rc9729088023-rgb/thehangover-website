@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hangover Cafe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+        .menu-img {
+            max-width: 80%;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contact, .order {
+            background: #fff;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 500px;
+        }
+        .order button {
+            background-color: #ff6600;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .order button:hover {
+            background-color: #e65c00;
+        }
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to The Hangover Cafe</h1>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>The Hangover Cafe is your go-to place in Rohtak for delicious food and a cozy ambiance. Come and experience the vibe!</p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <img src="menu1.png" alt="Menu 1" class="menu-img">
+        <img src="menu2.png" alt="Menu 2" class="menu-img">
+        <img src="menu3.png" alt="Menu 3" class="menu-img">
+        <img src="menu4.png" alt="Menu 4" class="menu-img">
+        <img src="menu5.png" alt="Menu 5" class="menu-img">
+    </section>
+    <section id="order">
+        <h2>Place Your Order</h2>
+        <div class="order">
+            <p>Want to enjoy your favorite dishes at home? Click below to order now!</p>
+            <button onclick="alert('Order facility coming soon!')">Order Now</button>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact">
+            <p><strong>Owner:</strong> Anil</p>
+            <p><strong>Phone:</strong> 7015881670</p>
+            <p><strong>Address:</strong> Bhajrang Bhawan, Gandhi Camp, Rohtak, 124001</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 The Hangover Cafe. All rights reserved.</p>
+    </footer>
+</body>
+</html>
